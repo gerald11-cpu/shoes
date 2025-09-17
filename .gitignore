@@ -1,0 +1,22 @@
+# Ignore system and OneDrive junk
+*.log
+*.exe
+*.dll
+*.dat
+*.ini
+*.lnk
+*.pdf
+*.docx
+*.pptx
+*.mp4
+*.jpg
+*.png
+*.zip
+
+# Ignore parent folders
+../*
+
+# Node modules (if any)
+node_modules/
+
+^T
